@@ -1,0 +1,4503 @@
+canonical_identifier: bkk:krp/KR3ef016/v1
+canonical_location: https://kanripo.org/bkk/KR3ef016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 傷寒懸解
+  identifiers:
+    krp: KR3ef016
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef016.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ef016_001.yaml, hash: 'sha256:e698449585ece387c543b2e401ee58dd314cb998460a9407c084d65689e7f61f'}
+  - {seq: 2, filename: KR3ef016_002.yaml, hash: 'sha256:8c4f1d9016852318a4c8cd2a2e81a3dbac54e8f046bbaee588dd41c0f592dfd9'}
+  - {seq: 3, filename: KR3ef016_003.yaml, hash: 'sha256:53467b61ec6ab7fd8e560771024f0e8beb8847775377406d44edc7d2b620df8a'}
+  - {seq: 4, filename: KR3ef016_004.yaml, hash: 'sha256:ebcff8ea12c8ed3b67944647b3a0e3585a5e1d895c153c29c5c3d7254f31e631'}
+  - {seq: 5, filename: KR3ef016_005.yaml, hash: 'sha256:7f8f8fdbe0b60bd8fed2808820629b9d47ede03845f8837d2af8fde5c98545c1'}
+  - {seq: 6, filename: KR3ef016_006.yaml, hash: 'sha256:91ea4d277de0d340e8b13a90d57ee38a97ce9409fa4e73917be3bf2ed09a392b'}
+  - {seq: 7, filename: KR3ef016_007.yaml, hash: 'sha256:ec0807e5e04ee605f8e7cc43fbe296895a706fac31b196ea57e02bc91e366fd9'}
+  - {seq: 8, filename: KR3ef016_008.yaml, hash: 'sha256:4fe37c4773c56adba9bf46403ebb7c524e6a793fa4d13bce9a400a2c3f52f130'}
+  - {seq: 9, filename: KR3ef016_009.yaml, hash: 'sha256:1a850b27d0211a55ca1dc25d15ee15c67f01a003218a755c3f681304d0727cdf'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ef016_001.markers.yaml, hash: 'sha256:68d2e155cef6b2b3e6de04b7cdd6d70aaf45765626d1b3d6dad492553da91c2c'}
+  - {seq: 2, role: markers, filename: assets/KR3ef016_002.markers.yaml, hash: 'sha256:7747e4d8d4b5af46e86266f3bfcfe451456aa1e414deec01602b080ed965237f'}
+  - {seq: 3, role: markers, filename: assets/KR3ef016_003.markers.yaml, hash: 'sha256:3d9ee6ba51206cb8f1d87b3157d483a964ba71b41c47e40d635ce62ffd34e02c'}
+  - {seq: 4, role: markers, filename: assets/KR3ef016_004.markers.yaml, hash: 'sha256:078f1cee762094a918672031c06e4d2b672ddc8d38e0a69b65d5042b9b0d5ef6'}
+  - {seq: 5, role: markers, filename: assets/KR3ef016_005.markers.yaml, hash: 'sha256:5485866a33e00e4033ed22d69f2070582c6ea80b97d7c6400609d89057d8e236'}
+  - {seq: 6, role: markers, filename: assets/KR3ef016_006.markers.yaml, hash: 'sha256:1744f345926d8b758da99a32c99d9bdb8f064770fe2caf97af16be34922ad04b'}
+  - {seq: 7, role: markers, filename: assets/KR3ef016_007.markers.yaml, hash: 'sha256:e190957dc02ba83378c922d7e57d6020af466021ec08c0f0116584d1954b0095'}
+  - {seq: 8, role: markers, filename: assets/KR3ef016_008.markers.yaml, hash: 'sha256:f5ee372ac03b81c5a962f0dd56fc17a937a77bd3e70f88b6677802962880f1a1'}
+  - {seq: 9, role: markers, filename: assets/KR3ef016_009.markers.yaml, hash: 'sha256:24a9abe9db4b349060bbafb20ffa90117c3d2e659908de3f86f46e5ff373ac79'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.h1s1
+    span:
+    - body
+    - 0
+    - 2898
+  label: 卷首
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2d2
+    span:
+    - body
+    - 2
+    - 2898
+  label: 仲景微旨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d2
+    span:
+    - body
+    - 6
+    - 574
+  label: 寒溫異氣
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d3
+    span:
+    - body
+    - 574
+    - 955
+  label: 傳經大凡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d4
+    span:
+    - body
+    - 955
+    - 1267
+  label: 解期早晚
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d5
+    span:
+    - body
+    - 1267
+    - 1448
+  label: 寒熱死生
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d6
+    span:
+    - body
+    - 1448
+    - 1724
+  label: 營衛殊病
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d7
+    span:
+    - body
+    - 1724
+    - 2174
+  label: 六經分篇
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d8
+    span:
+    - body
+    - 2174
+    - 2569
+  label: 六氣司令
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d9
+    span:
+    - body
+    - 2569
+    - 2704
+  label: 一氣獨勝
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ef016_jc_NaN-d2.d2d10
+    span:
+    - body
+    - 2704
+    - 2898
+  label: 篇章次第
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 7730
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 7730
+  label: 脈法上篇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d4
+    span:
+    - body
+    - 247
+    - 1143
+  label: 脈法上篇提綱脈法一
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d5
+    span:
+    - body
+    - 1143
+    - 1441
+  label: 脈法二
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d6
+    span:
+    - body
+    - 1441
+    - 1522
+  label: 脈法三
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d7
+    span:
+    - body
+    - 1522
+    - 1643
+  label: 脈法四
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d8
+    span:
+    - body
+    - 1643
+    - 1898
+  label: 脈法五
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d9
+    span:
+    - body
+    - 1898
+    - 1969
+  label: 脈法六
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d10
+    span:
+    - body
+    - 1969
+    - 2276
+  label: 脈法七
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d11
+    span:
+    - body
+    - 2276
+    - 2516
+  label: 脈法八
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d12
+    span:
+    - body
+    - 2516
+    - 2624
+  label: 脈法九
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d13
+    span:
+    - body
+    - 2624
+    - 2686
+  label: 脈法十
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d14
+    span:
+    - body
+    - 2686
+    - 2800
+  label: 脈法十一
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d15
+    span:
+    - body
+    - 2800
+    - 2875
+  label: 脈法十二
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d16
+    span:
+    - body
+    - 2875
+    - 2948
+  label: 脈法十三
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d17
+    span:
+    - body
+    - 2948
+    - 3861
+  label: 脈法十四
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d18
+    span:
+    - body
+    - 3861
+    - 4095
+  label: 脈法十五
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d19
+    span:
+    - body
+    - 4095
+    - 4271
+  label: 脈法十六
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d20
+    span:
+    - body
+    - 4271
+    - 4603
+  label: 脈法十七
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d21
+    span:
+    - body
+    - 4603
+    - 5124
+  label: 脈法十八
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d22
+    span:
+    - body
+    - 5124
+    - 5438
+  label: 脈法十九
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d23
+    span:
+    - body
+    - 5438
+    - 5635
+  label: 脈法二十
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d24
+    span:
+    - body
+    - 5635
+    - 5880
+  label: 脈法二十一
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d25
+    span:
+    - body
+    - 5880
+    - 6028
+  label: 脈法二十二
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d26
+    span:
+    - body
+    - 6028
+    - 6299
+  label: 脈法二十三
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d27
+    span:
+    - body
+    - 6299
+    - 6418
+  label: 脈法二十四
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d28
+    span:
+    - body
+    - 6418
+    - 6523
+  label: 脈法二十五
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d29
+    span:
+    - body
+    - 6523
+    - 6640
+  label: 脈法二十六
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d30
+    span:
+    - body
+    - 6640
+    - 6950
+  label: 脈法二十七
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d31
+    span:
+    - body
+    - 6950
+    - 7127
+  label: 脈法二十八
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d32
+    span:
+    - body
+    - 7127
+    - 7300
+  label: 脈法二十九
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d33
+    span:
+    - body
+    - 7300
+    - 7610
+  label: 脈法三十
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ef016_jc_001-d3.d2d34
+    span:
+    - body
+    - 7610
+    - 7730
+  label: 脈法三十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 9576
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 9576
+  label: 脈法下篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d4
+    span:
+    - body
+    - 122
+    - 222
+  label: 脈法下篇提綱
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d5
+    span:
+    - body
+    - 222
+    - 417
+  label: 脈法三十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d6
+    span:
+    - body
+    - 417
+    - 693
+  label: 脈法三十三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d7
+    span:
+    - body
+    - 693
+    - 746
+  label: 脈法三十四
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d8
+    span:
+    - body
+    - 746
+    - 896
+  label: 脈法三十五
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d9
+    span:
+    - body
+    - 896
+    - 1231
+  label: 脈法三十六
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d10
+    span:
+    - body
+    - 1231
+    - 1290
+  label: 脈法三十七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d11
+    span:
+    - body
+    - 1290
+    - 1583
+  label: 脈法三十八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d12
+    span:
+    - body
+    - 1583
+    - 1783
+  label: 脈法三十九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d13
+    span:
+    - body
+    - 1783
+    - 1885
+  label: 脈法四十
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d14
+    span:
+    - body
+    - 1885
+    - 2176
+  label: 脈法四十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d15
+    span:
+    - body
+    - 2176
+    - 2320
+  label: 脈法四十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d16
+    span:
+    - body
+    - 2320
+    - 2628
+  label: 脈法四十三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d17
+    span:
+    - body
+    - 2628
+    - 2823
+  label: 脈法四十四
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d18
+    span:
+    - body
+    - 2823
+    - 3136
+  label: 脈法四十五
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d19
+    span:
+    - body
+    - 3136
+    - 3288
+  label: 脈法四十六
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d20
+    span:
+    - body
+    - 3288
+    - 3481
+  label: 脈法四十七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d21
+    span:
+    - body
+    - 3481
+    - 3673
+  label: 脈法四十八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d22
+    span:
+    - body
+    - 3673
+    - 3802
+  label: 脈法四十九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d23
+    span:
+    - body
+    - 3802
+    - 3984
+  label: 脈法五十
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d24
+    span:
+    - body
+    - 3984
+    - 4200
+  label: 脈法五十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d25
+    span:
+    - body
+    - 4200
+    - 4356
+  label: 脈法五十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d26
+    span:
+    - body
+    - 4356
+    - 4449
+  label: 脈法五十三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d27
+    span:
+    - body
+    - 4449
+    - 4606
+  label: 脈法五十四
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d28
+    span:
+    - body
+    - 4606
+    - 4891
+  label: 脈法五十五
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d29
+    span:
+    - body
+    - 4891
+    - 5177
+  label: 脈法五十六
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d30
+    span:
+    - body
+    - 5177
+    - 5265
+  label: 脈法五十七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d31
+    span:
+    - body
+    - 5265
+    - 5615
+  label: 脈法五十八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d32
+    span:
+    - body
+    - 5615
+    - 5707
+  label: 脈法五十九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d33
+    span:
+    - body
+    - 5707
+    - 5902
+  label: 脈法六十
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d34
+    span:
+    - body
+    - 5902
+    - 6033
+  label: 脈法六十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d35
+    span:
+    - body
+    - 6033
+    - 6340
+  label: 脈法六十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d36
+    span:
+    - body
+    - 6340
+    - 6546
+  label: 脈法六十三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d37
+    span:
+    - body
+    - 6546
+    - 6740
+  label: 脈法六十四
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d38
+    span:
+    - body
+    - 6740
+    - 6796
+  label: 脈法六十五
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d39
+    span:
+    - body
+    - 6796
+    - 6919
+  label: 脈法六十六
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d40
+    span:
+    - body
+    - 6919
+    - 7091
+  label: 脈法六十七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d41
+    span:
+    - body
+    - 7091
+    - 7154
+  label: 脈法六十八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d42
+    span:
+    - body
+    - 7154
+    - 7257
+  label: 脈法六十九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d43
+    span:
+    - body
+    - 7257
+    - 7575
+  label: 脈法七十
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d44
+    span:
+    - body
+    - 7575
+    - 7662
+  label: 脈法七十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d45
+    span:
+    - body
+    - 7662
+    - 7830
+  label: 脈法七十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d46
+    span:
+    - body
+    - 7830
+    - 7905
+  label: 脈法七十三
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d47
+    span:
+    - body
+    - 7905
+    - 8019
+  label: 脈法七十四
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d48
+    span:
+    - body
+    - 8019
+    - 8239
+  label: 脈法七十五
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d49
+    span:
+    - body
+    - 8239
+    - 8322
+  label: 脈法七十六
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d50
+    span:
+    - body
+    - 8322
+    - 8449
+  label: 脈法七十七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d51
+    span:
+    - body
+    - 8449
+    - 8638
+  label: 脈法七十八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d52
+    span:
+    - body
+    - 8638
+    - 8786
+  label: 脈法七十九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d53
+    span:
+    - body
+    - 8786
+    - 8881
+  label: 脈法八十
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d54
+    span:
+    - body
+    - 8881
+    - 9160
+  label: 脈法八十一
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d55
+    span:
+    - body
+    - 9160
+    - 9445
+  label: 脈法八十二
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ef016_jc_002-d4.d2d56
+    span:
+    - body
+    - 9445
+    - 9576
+  label: 脈法八十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 13910
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 13910
+  label: 太陽經上篇五十三章
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d2
+    span:
+    - body
+    - 11
+    - 1301
+  label: 太陽本病
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d3
+    span:
+    - body
+    - 1301
+    - 1616
+  label: 太陽經提綱一太陽一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d4
+    span:
+    - body
+    - 1616
+    - 2049
+  label: 風寒總綱一太陽二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d5
+    span:
+    - body
+    - 2049
+    - 2196
+  label: 風寒總綱二太陽三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d6
+    span:
+    - body
+    - 2196
+    - 2272
+  label: 太陽中風十五章
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d7
+    span:
+    - body
+    - 2272
+    - 2414
+  label: 太陽中風一太陽四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d8
+    span:
+    - body
+    - 2414
+    - 2473
+  label: 太陽中風桂枝湯證
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d9
+    span:
+    - body
+    - 2473
+    - 2641
+  label: 太陽中風桂枝一太陽五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d10
+    span:
+    - body
+    - 2641
+    - 2823
+  label: 桂枝湯一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d11
+    span:
+    - body
+    - 2823
+    - 3004
+  label: 銖兩升斗考
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d12
+    span:
+    - body
+    - 3004
+    - 3202
+  label: 桂枝證二太陽六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d13
+    span:
+    - body
+    - 3202
+    - 3331
+  label: 桂枝證三太陽七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d14
+    span:
+    - body
+    - 3331
+    - 3447
+  label: 桂枝證四太陽八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d15
+    span:
+    - body
+    - 3447
+    - 3695
+  label: 桂枝證五太陽九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d16
+    span:
+    - body
+    - 3695
+    - 3831
+  label: 桂枝證六太陽十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d17
+    span:
+    - body
+    - 3831
+    - 3925
+  label: 桂枝證七太陽十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d18
+    span:
+    - body
+    - 3925
+    - 4004
+  label: 桂枝證八太陽十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d19
+    span:
+    - body
+    - 4004
+    - 4145
+  label: 桂枝證九太陽十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d20
+    span:
+    - body
+    - 4145
+    - 4208
+  label: 桂枝證十太陽十四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d21
+    span:
+    - body
+    - 4208
+    - 4450
+  label: 桂枝證十一太陽十五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d22
+    span:
+    - body
+    - 4450
+    - 4489
+  label: 忌桂枝十二太陽十六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d23
+    span:
+    - body
+    - 4489
+    - 4602
+  label: 忌桂枝證十三太陽十七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d24
+    span:
+    - body
+    - 4602
+    - 4785
+  label: 忌桂枝證十四太陽十八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d25
+    span:
+    - body
+    - 4785
+    - 4846
+  label: 太陽傷寒九章
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d26
+    span:
+    - body
+    - 4846
+    - 4940
+  label: 太陽傷寒一太陽十九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d27
+    span:
+    - body
+    - 4940
+    - 4999
+  label: 太陽傷寒麻黃湯證
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d28
+    span:
+    - body
+    - 4999
+    - 5404
+  label: 太陽傷寒麻黃證一太陽二十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d29
+    span:
+    - body
+    - 5404
+    - 5486
+  label: 麻黃湯二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d30
+    span:
+    - body
+    - 5486
+    - 5561
+  label: 麻黃證二太陽二十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d31
+    span:
+    - body
+    - 5561
+    - 5640
+  label: 麻黃證三太陽二十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d32
+    span:
+    - body
+    - 5640
+    - 5866
+  label: 麻黃證四太陽二十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d33
+    span:
+    - body
+    - 5866
+    - 5944
+  label: 麻黃證五太陽二十四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d34
+    span:
+    - body
+    - 5944
+    - 6013
+  label: 麻黃證六太陽二十五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d35
+    span:
+    - body
+    - 6013
+    - 6179
+  label: 麻黃證七太陽二十六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d36
+    span:
+    - body
+    - 6179
+    - 6289
+  label: 忌麻黃證八太陽二十七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d37
+    span:
+    - body
+    - 6289
+    - 6462
+  label: 太陽風寒雙感證四章
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d38
+    span:
+    - body
+    - 6462
+    - 6991
+  label: 桂枝各半證一太陽二十八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d39
+    span:
+    - body
+    - 6991
+    - 7072
+  label: 桂枝麻黃各半湯三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d40
+    span:
+    - body
+    - 7072
+    - 7309
+  label: 桂枝越婢證二太陽二十九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d41
+    span:
+    - body
+    - 7309
+    - 7538
+  label: 桂枝越婢證三太陽三十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d42
+    span:
+    - body
+    - 7538
+    - 7610
+  label: 桂枝二越婢一湯四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d43
+    span:
+    - body
+    - 7610
+    - 7845
+  label: 桂二麻一證四太陽三十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d44
+    span:
+    - body
+    - 7845
+    - 7927
+  label: 桂枝二麻黃一湯五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d45
+    span:
+    - body
+    - 7927
+    - 8102
+  label: 太陽傷寒大青龍證二章
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d46
+    span:
+    - body
+    - 8102
+    - 8530
+  label: 大青龍證一太陽三十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d47
+    span:
+    - body
+    - 8530
+    - 8639
+  label: 大青龍湯六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d48
+    span:
+    - body
+    - 8639
+    - 9027
+  label: 大青龍證二太陽三十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d49
+    span:
+    - body
+    - 9027
+    - 9172
+  label: 太陽傷寒小青龍證
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d50
+    span:
+    - body
+    - 9172
+    - 9346
+  label: 小青龍證一太陽三十四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d51
+    span:
+    - body
+    - 9346
+    - 9540
+  label: 小青龍湯七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d52
+    span:
+    - body
+    - 9540
+    - 9637
+  label: 小青龍證二太陽三十五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d53
+    span:
+    - body
+    - 9637
+    - 9772
+  label: 小青龍證三太陽三十六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d54
+    span:
+    - body
+    - 9772
+    - 9948
+  label: 太陽傷寒白虎證四章
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d55
+    span:
+    - body
+    - 9948
+    - 10171
+  label: 白虎證一太陽三十七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d56
+    span:
+    - body
+    - 10171
+    - 10212
+  label: 白虎湯八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d57
+    span:
+    - body
+    - 10212
+    - 10344
+  label: 白虎證二太陽三十八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d58
+    span:
+    - body
+    - 10344
+    - 10468
+  label: 白虎證三太陽三十九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d59
+    span:
+    - body
+    - 10468
+    - 10513
+  label: 白虎加人參湯九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d60
+    span:
+    - body
+    - 10513
+    - 10598
+  label: 白虎證四太陽四十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d61
+    span:
+    - body
+    - 10598
+    - 10827
+  label: 太陽風寒五苓散證三章太陽入太陰去路
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d62
+    span:
+    - body
+    - 10827
+    - 10998
+  label: 五苓散一太陽四十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d63
+    span:
+    - body
+    - 10998
+    - 11052
+  label: 五苓散十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d64
+    span:
+    - body
+    - 11052
+    - 11147
+  label: 五苓證二太陽四十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d65
+    span:
+    - body
+    - 11147
+    - 11188
+  label: 茯苓甘草湯十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d66
+    span:
+    - body
+    - 11188
+    - 11510
+  label: 五苓證三太陽四十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d67
+    span:
+    - body
+    - 11510
+    - 11534
+  label: 文蛤散十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d68
+    span:
+    - body
+    - 11534
+    - 11679
+  label: 白散十三
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d69
+    span:
+    - body
+    - 11679
+    - 11846
+  label: 太陽傷寒抵當湯證四章太陽入陽明去路
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d70
+    span:
+    - body
+    - 11846
+    - 12088
+  label: 桃核承氣證一太陽四十四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d71
+    span:
+    - body
+    - 12088
+    - 12158
+  label: 桃核承氣湯十四
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d72
+    span:
+    - body
+    - 12158
+    - 12338
+  label: 抵當證二太陽四十五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d73
+    span:
+    - body
+    - 12338
+    - 12391
+  label: 抵當湯十五
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d74
+    span:
+    - body
+    - 12391
+    - 12522
+  label: 抵當湯證三太陽四十六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d75
+    span:
+    - body
+    - 12522
+    - 12618
+  label: 抵當證四太陽四十七
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d76
+    span:
+    - body
+    - 12618
+    - 12675
+  label: 抵當丸十六
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d77
+    span:
+    - body
+    - 12675
+    - 12760
+  label: 太陽傳經
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d78
+    span:
+    - body
+    - 12760
+    - 12837
+  label: 傳經一太陽四十八
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d79
+    span:
+    - body
+    - 12837
+    - 12988
+  label: 傳經二太陽四十九
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d80
+    span:
+    - body
+    - 12988
+    - 13151
+  label: 傳經三太陽五十
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d81
+    span:
+    - body
+    - 13151
+    - 13522
+  label: 傳經四太陽五十一
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d82
+    span:
+    - body
+    - 13522
+    - 13877
+  label: 傳經五太陽五十二
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ef016_jc_003-d5.d2d83
+    span:
+    - body
+    - 13877
+    - 13910
+  label: 太陽解期太陽五十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 10731
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6d2
+    span:
+    - body
+    - 2
+    - 10731
+  label: 太陽經中篇五十六章
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d2
+    span:
+    - body
+    - 11
+    - 273
+  label: 太陽壞病
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d3
+    span:
+    - body
+    - 273
+    - 500
+  label: 太陽壞病提綱一太陽五十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d4
+    span:
+    - body
+    - 500
+    - 631
+  label: 壞病提綱二太陽五十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d5
+    span:
+    - body
+    - 631
+    - 719
+  label: 太陽壞病入陽明去路十五章
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d6
+    span:
+    - body
+    - 719
+    - 901
+  label: 太陽壞病入陽明桂枝證一太陽五十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d7
+    span:
+    - body
+    - 901
+    - 1127
+  label: 發汗亡津證二太陽五十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d8
+    span:
+    - body
+    - 1127
+    - 1283
+  label: 麻杏甘石證三太陽五十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d9
+    span:
+    - body
+    - 1283
+    - 1345
+  label: 麻黃杏仁甘草石膏湯十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d10
+    span:
+    - body
+    - 1345
+    - 1427
+  label: 汗後作喘證四太陽五十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d11
+    span:
+    - body
+    - 1427
+    - 1595
+  label: 麻杏甘石證五太陽六十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d12
+    span:
+    - body
+    - 1595
+    - 1780
+  label: 人參白虎證六太陽六十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d13
+    span:
+    - body
+    - 1780
+    - 1911
+  label: 人參白虎證七太陽六十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d14
+    span:
+    - body
+    - 1911
+    - 2070
+  label: 表裡俱虛證八太陽六十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d15
+    span:
+    - body
+    - 2070
+    - 2189
+  label: 調胃承氣證九太陽六十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d16
+    span:
+    - body
+    - 2189
+    - 2540
+  label: 陰陽俱虛證十太陽六十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d17
+    span:
+    - body
+    - 2540
+    - 2947
+  label: 炎熱入胃證十一太陽六十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d18
+    span:
+    - body
+    - 2947
+    - 3035
+  label: 火邪圊血證十二太陽六十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d19
+    span:
+    - body
+    - 3035
+    - 3114
+  label: 火逆助邪證十三太陽六十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d20
+    span:
+    - body
+    - 3114
+    - 3198
+  label: 火逆吐血證十四太陽六十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d21
+    span:
+    - body
+    - 3198
+    - 3330
+  label: 火邪內攻證十五太陽七十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d22
+    span:
+    - body
+    - 3330
+    - 3415
+  label: 太陽壞病入太陰去路一十一章
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d23
+    span:
+    - body
+    - 3415
+    - 3707
+  label: 太陽壞病入太陰五苓散證一太陽七十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d24
+    span:
+    - body
+    - 3707
+    - 3823
+  label: 五苓散證二太陽七十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d25
+    span:
+    - body
+    - 3823
+    - 4272
+  label: 甘草乾姜證三太陽七十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d26
+    span:
+    - body
+    - 4272
+    - 4308
+  label: 甘草乾薑湯十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d27
+    span:
+    - body
+    - 4308
+    - 4341
+  label: 芍藥甘草湯十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d28
+    span:
+    - body
+    - 4341
+    - 4984
+  label: 甘草乾姜證四太陽七十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d29
+    span:
+    - body
+    - 4984
+    - 5056
+  label: 汗後吐逆證五太陽七十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d30
+    span:
+    - body
+    - 5056
+    - 5156
+  label: 汗後吐逆證六太陽七十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d31
+    span:
+    - body
+    - 5156
+    - 5250
+  label: 吐後生煩證七太陽七十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d32
+    span:
+    - body
+    - 5250
+    - 5514
+  label: 吐後作吐證八太陽七十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d33
+    span:
+    - body
+    - 5514
+    - 5724
+  label: 身疼下利證九太陽七十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d34
+    span:
+    - body
+    - 5724
+    - 5833
+  label: 新加湯證十太陽八十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d35
+    span:
+    - body
+    - 5833
+    - 5885
+  label: 新加湯二十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d36
+    span:
+    - body
+    - 5885
+    - 6133
+  label: 葛根連芩證十一太陽八十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d37
+    span:
+    - body
+    - 6133
+    - 6187
+  label: 葛根黃連黃芩湯二十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d38
+    span:
+    - body
+    - 6187
+    - 6299
+  label: 桂枝去芍藥證十二太陽八十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d39
+    span:
+    - body
+    - 6299
+    - 6337
+  label: 桂枝去芍藥湯二十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d40
+    span:
+    - body
+    - 6337
+    - 6396
+  label: 桂枝去芍藥加附子湯二十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d41
+    span:
+    - body
+    - 6396
+    - 6471
+  label: 桂枝厚朴杏子證十三太陽八十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d42
+    span:
+    - body
+    - 6471
+    - 6538
+  label: 桂枝加厚朴杏子湯二十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d43
+    span:
+    - body
+    - 6538
+    - 6588
+  label: 桂枝厚朴杏子證十四太陽八十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d44
+    span:
+    - body
+    - 6588
+    - 6757
+  label: 桂枝去桂加茯苓白朮證十五太陽八十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d45
+    span:
+    - body
+    - 6757
+    - 6823
+  label: 桂枝去桂加茯苓白朮湯二十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d46
+    span:
+    - body
+    - 6823
+    - 6931
+  label: 厚朴姜夏參甘證十六太陽八十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d47
+    span:
+    - body
+    - 6931
+    - 6989
+  label: 厚朴生薑甘草半夏人參湯二十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d48
+    span:
+    - body
+    - 6989
+    - 7083
+  label: 梔子厚朴證十七太陽八十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d49
+    span:
+    - body
+    - 7083
+    - 7141
+  label: 梔子厚朴湯二十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d50
+    span:
+    - body
+    - 7141
+    - 7224
+  label: 梔子乾薑證十八太陽八十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d51
+    span:
+    - body
+    - 7224
+    - 7268
+  label: 梔子乾薑湯二十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d52
+    span:
+    - body
+    - 7268
+    - 7350
+  label: 梔子香豉證十九太陽八十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d53
+    span:
+    - body
+    - 7350
+    - 7406
+  label: 梔子豉湯二十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d54
+    span:
+    - body
+    - 7406
+    - 7542
+  label: 梔子香豉證二十太陽九十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d55
+    span:
+    - body
+    - 7542
+    - 7586
+  label: 梔子甘草豉湯三十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d56
+    span:
+    - body
+    - 7586
+    - 7630
+  label: 梔子生薑豉湯三十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d57
+    span:
+    - body
+    - 7630
+    - 7696
+  label: 忌梔子證二十一太陽九十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d58
+    span:
+    - body
+    - 7696
+    - 7790
+  label: 太陽壞病入少陰去路十七章
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d59
+    span:
+    - body
+    - 7790
+    - 7969
+  label: 太陽壞病入少陰桂枝附子證一太陽九十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d60
+    span:
+    - body
+    - 7969
+    - 8024
+  label: 桂枝加附子湯三十二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d61
+    span:
+    - body
+    - 8024
+    - 8110
+  label: 芍藥甘草附子證二太陽九十三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d62
+    span:
+    - body
+    - 8110
+    - 8152
+  label: 芍藥甘草附子湯
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d63
+    span:
+    - body
+    - 8152
+    - 8229
+  label: 內外俱虛證三太陽九十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d64
+    span:
+    - body
+    - 8229
+    - 8407
+  label: 苓桂術甘證四太陽九十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d65
+    span:
+    - body
+    - 8407
+    - 8453
+  label: 茯苓白朮桂枝甘草湯三十四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d66
+    span:
+    - body
+    - 8453
+    - 8658
+  label: 真武湯證五太陽九十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d67
+    span:
+    - body
+    - 8658
+    - 8777
+  label: 桂枝甘草證六太陽九十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d68
+    span:
+    - body
+    - 8777
+    - 8809
+  label: 桂枝甘草湯三十五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d69
+    span:
+    - body
+    - 8809
+    - 8921
+  label: 陽虛耳聾證七太陽九十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d70
+    span:
+    - body
+    - 8921
+    - 9152
+  label: 身重心悸證八太陽九十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d71
+    span:
+    - body
+    - 9152
+    - 9352
+  label: 桂苓甘棗證九太陽一百
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d72
+    span:
+    - body
+    - 9352
+    - 9445
+  label: 茯苓桂枝甘草大棗湯三十六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d73
+    span:
+    - body
+    - 9445
+    - 9589
+  label: 桂枝加桂證十太陽一百零一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d74
+    span:
+    - body
+    - 9589
+    - 9636
+  label: 桂枝加桂湯三十七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d75
+    span:
+    - body
+    - 9636
+    - 9720
+  label: 桂枝加桂證十一太陽一百零二
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d76
+    span:
+    - body
+    - 9720
+    - 9858
+  label: 桂枝去芍藥加蜀漆龍骨牡蠣證十二太陽一百零三
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d77
+    span:
+    - body
+    - 9858
+    - 9939
+  label: 桂枝去芍藥加蜀漆龍骨牡蠣湯三十八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d78
+    span:
+    - body
+    - 9939
+    - 9982
+  label: 溫針亡陽證十三太陽一百零四
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d79
+    span:
+    - body
+    - 9982
+    - 10090
+  label: 桂枝甘草龍骨牡蠣證十四太陽一百零五
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d80
+    span:
+    - body
+    - 10090
+    - 10138
+  label: 桂枝甘草龍骨牡蠣湯三十九
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d81
+    span:
+    - body
+    - 10138
+    - 10214
+  label: 茯苓四逆證十五太陽一百零六
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d82
+    span:
+    - body
+    - 10214
+    - 10266
+  label: 茯苓四逆湯四十
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d83
+    span:
+    - body
+    - 10266
+    - 10396
+  label: 乾薑附子證十六太陽一百零七
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d84
+    span:
+    - body
+    - 10396
+    - 10434
+  label: 乾薑附子湯四十一
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d85
+    span:
+    - body
+    - 10434
+    - 10535
+  label: 禹餘糧證十七太陽一百零八
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d86
+    span:
+    - body
+    - 10535
+    - 10593
+  label: 太陽壞病入厥陰去路一章
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ef016_jc_004-d6.d2d87
+    span:
+    - body
+    - 10593
+    - 10731
+  label: 太陽壞病入厥陰胃冷吐蛔證一太陽一百零九
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 7146
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7d2
+    span:
+    - body
+    - 2
+    - 7146
+  label: 太陽經下篇二十五章
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d2
+    span:
+    - body
+    - 11
+    - 173
+  label: 太陽壞病結胸痞證
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d3
+    span:
+    - body
+    - 173
+    - 717
+  label: 太陽壞病結胸痞證提綱一太陽一百一十
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d4
+    span:
+    - body
+    - 717
+    - 862
+  label: 太陽壞病結胸證十二章
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d5
+    span:
+    - body
+    - 862
+    - 1503
+  label: 太陽壞病結胸大陷胸證一太陽一百一十一
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d6
+    span:
+    - body
+    - 1503
+    - 1560
+  label: 大陷胸湯四十二
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d7
+    span:
+    - body
+    - 1560
+    - 1714
+  label: 大陷胸證二太陽一百一十二
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d8
+    span:
+    - body
+    - 1714
+    - 1851
+  label: 大陷胸證三太陽一百一十三
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d9
+    span:
+    - body
+    - 1851
+    - 1940
+  label: 大陷胸丸證四太陽一百一十四
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d10
+    span:
+    - body
+    - 1940
+    - 2031
+  label: 大陷胸丸四十三
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d11
+    span:
+    - body
+    - 2031
+    - 2208
+  label: 結胸忌下證五太陽一百一十五
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d12
+    span:
+    - body
+    - 2208
+    - 2285
+  label: 結胸煩躁證六太陽一百一十六
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d13
+    span:
+    - body
+    - 2285
+    - 2440
+  label: 小結胸證七太陽一百一十七
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d14
+    span:
+    - body
+    - 2440
+    - 2487
+  label: 小陷胸湯四十四
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d15
+    span:
+    - body
+    - 2487
+    - 2844
+  label: 臟結證八太陽一百一十八
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d16
+    span:
+    - body
+    - 2844
+    - 2974
+  label: 臟結證九太陽一百一十九
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d17
+    span:
+    - body
+    - 2974
+    - 3106
+  label: 臟結證十太陽一百二十
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d18
+    span:
+    - body
+    - 3106
+    - 3389
+  label: 結胸脈法十一太陽一百二十一
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d19
+    span:
+    - body
+    - 3389
+    - 3669
+  label: 結胸變證十二太陽一百二十二
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d20
+    span:
+    - body
+    - 3669
+    - 3856
+  label: 太陽壞病痞證十二章
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d21
+    span:
+    - body
+    - 3856
+    - 4120
+  label: 太陽壞病痞證人參桂枝湯證一太陽一百二十三
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d22
+    span:
+    - body
+    - 4120
+    - 4178
+  label: 桂枝人參湯四十五
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d23
+    span:
+    - body
+    - 4178
+    - 4440
+  label: 大黃黃連瀉心湯證二太陽一百二十四
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d24
+    span:
+    - body
+    - 4440
+    - 4473
+  label: 大黃黃連瀉心湯四十六
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d25
+    span:
+    - body
+    - 4473
+    - 4792
+  label: 附子瀉心證三太陽一百二十五
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d26
+    span:
+    - body
+    - 4792
+    - 4851
+  label: 附子瀉心湯四十七
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d27
+    span:
+    - body
+    - 4851
+    - 5073
+  label: 十棗湯證四太陽一百二十六
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d28
+    span:
+    - body
+    - 5073
+    - 5159
+  label: 十棗湯四十八
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d29
+    span:
+    - body
+    - 5159
+    - 5311
+  label: 生薑瀉心證五太陽一百二十七
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d30
+    span:
+    - body
+    - 5311
+    - 5378
+  label: 生薑瀉心湯四十九
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d31
+    span:
+    - body
+    - 5378
+    - 5609
+  label: 甘草瀉心湯證六太陽一百二十八
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d32
+    span:
+    - body
+    - 5609
+    - 5667
+  label: 甘草瀉心湯五十
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d33
+    span:
+    - body
+    - 5667
+    - 5885
+  label: 石脂禹餘糧證七太陽一百二十九
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d34
+    span:
+    - body
+    - 5885
+    - 5921
+  label: 赤石脂禹餘糧湯五十一
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d35
+    span:
+    - body
+    - 5921
+    - 6089
+  label: 五苓散證八太陽一百三十
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d36
+    span:
+    - body
+    - 6089
+    - 6255
+  label: 旋覆代赭證九太陽一百三十一
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d37
+    span:
+    - body
+    - 6255
+    - 6323
+  label: 旋覆花代赭石湯五十二
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d38
+    span:
+    - body
+    - 6323
+    - 6475
+  label: 瓜蒂散證十太陽一百三十二
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d39
+    span:
+    - body
+    - 6475
+    - 6543
+  label: 瓜蒂散五十三
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d40
+    span:
+    - body
+    - 6543
+    - 6928
+  label: 經脈動惕證十一太陽一百三十三
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ef016_jc_005-d7.d2d41
+    span:
+    - body
+    - 6928
+    - 7146
+  label: 表裡俱虛證十二太陽一百三十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 8657
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8d2
+    span:
+    - body
+    - 2
+    - 8657
+  label: 陽明經上篇五十章
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d2
+    span:
+    - body
+    - 10
+    - 363
+  label: 陽明實證
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d3
+    span:
+    - body
+    - 363
+    - 708
+  label: 陽明經提綱一陽明一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d4
+    span:
+    - body
+    - 708
+    - 782
+  label: 陽明提綱二陽明二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d5
+    span:
+    - body
+    - 782
+    - 857
+  label: 陽明外證一陽明三
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d6
+    span:
+    - body
+    - 857
+    - 950
+  label: 陽明外證二陽明四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d7
+    span:
+    - body
+    - 950
+    - 1234
+  label: 陽明外證三陽明五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d8
+    span:
+    - body
+    - 1234
+    - 1326
+  label: 陽明外證四陽明六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d9
+    span:
+    - body
+    - 1326
+    - 1564
+  label: 陽明外證五陽明七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d10
+    span:
+    - body
+    - 1564
+    - 1799
+  label: 陽明來路一陽明八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d11
+    span:
+    - body
+    - 1799
+    - 1911
+  label: 陽明來路二陽明九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d12
+    span:
+    - body
+    - 1911
+    - 1975
+  label: 陽明來路三陽明十
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d13
+    span:
+    - body
+    - 1975
+    - 2413
+  label: 陽明來路四陽明十一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d14
+    span:
+    - body
+    - 2413
+    - 2712
+  label: 陽明經病腑病汗下總綱一陽明十二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d15
+    span:
+    - body
+    - 2712
+    - 2815
+  label: 陽明經病七章腑病連經
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d16
+    span:
+    - body
+    - 2815
+    - 2887
+  label: 陽明經病桂枝證一陽明十三
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d17
+    span:
+    - body
+    - 2887
+    - 3055
+  label: 麻黃證二陽明十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d18
+    span:
+    - body
+    - 3055
+    - 3125
+  label: 麻黃證三陽明十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d19
+    span:
+    - body
+    - 3125
+    - 3266
+  label: 桂枝葛根證四陽明十六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d20
+    span:
+    - body
+    - 3266
+    - 3341
+  label: 桂枝加葛根湯五十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d21
+    span:
+    - body
+    - 3341
+    - 3417
+  label: 葛根證五陽明十七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d22
+    span:
+    - body
+    - 3417
+    - 3505
+  label: 葛根湯五十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d23
+    span:
+    - body
+    - 3505
+    - 3577
+  label: 葛根證六陽明十八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d24
+    span:
+    - body
+    - 3577
+    - 3642
+  label: 葛根半夏證七陽明十九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d25
+    span:
+    - body
+    - 3642
+    - 3727
+  label: 葛根加半夏湯五十六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d26
+    span:
+    - body
+    - 3727
+    - 3789
+  label: 陽明腑病二十七章
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d27
+    span:
+    - body
+    - 3789
+    - 3905
+  label: 陽明腑證調胃承氣證一陽明二十
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d28
+    span:
+    - body
+    - 3905
+    - 3960
+  label: 調胃承氣湯五十七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d29
+    span:
+    - body
+    - 3960
+    - 4070
+  label: 大承氣證二陽明二十一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d30
+    span:
+    - body
+    - 4070
+    - 4141
+  label: 大承氣湯五十八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d31
+    span:
+    - body
+    - 4141
+    - 4466
+  label: 小承氣湯證三陽明二十二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d32
+    span:
+    - body
+    - 4466
+    - 4524
+  label: 小承氣湯五十九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d33
+    span:
+    - body
+    - 4524
+    - 4603
+  label: 小承氣證五陽明二十三
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d34
+    span:
+    - body
+    - 4603
+    - 4678
+  label: 調胃承氣證五陽明二十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d35
+    span:
+    - body
+    - 4678
+    - 4854
+  label: 亡津便硬證六陽明二十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d36
+    span:
+    - body
+    - 4854
+    - 5001
+  label: 蜜煎導證七陽明二十六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d37
+    span:
+    - body
+    - 5001
+    - 5073
+  label: 蜜煎導方六十
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d38
+    span:
+    - body
+    - 5073
+    - 5106
+  label: 豬膽方六十一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d39
+    span:
+    - body
+    - 5106
+    - 5271
+  label: 麻仁丸證八陽明二十七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d40
+    span:
+    - body
+    - 5271
+    - 5333
+  label: 麻仁丸方六十二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d41
+    span:
+    - body
+    - 5333
+    - 5710
+  label: 大承氣證九陽明二十八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d42
+    span:
+    - body
+    - 5710
+    - 5941
+  label: 小承氣證十陽明二十九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d43
+    span:
+    - body
+    - 5941
+    - 6040
+  label: 小承氣證十一陽明三十
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d44
+    span:
+    - body
+    - 6040
+    - 6182
+  label: 大承氣證十二陽明三十一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d45
+    span:
+    - body
+    - 6182
+    - 6271
+  label: 亡津譫語證十三陽明三十二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d46
+    span:
+    - body
+    - 6271
+    - 6452
+  label: 大承氣證十四陽明三十三
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d47
+    span:
+    - body
+    - 6452
+    - 6650
+  label: 調胃承氣證十五陽明三十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d48
+    span:
+    - body
+    - 6650
+    - 6772
+  label: 大承氣證十六陽明三十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d49
+    span:
+    - body
+    - 6772
+    - 6832
+  label: 大承氣證十七陽明三十六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d50
+    span:
+    - body
+    - 6832
+    - 6992
+  label: 大承氣證十八陽明三十七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d51
+    span:
+    - body
+    - 6992
+    - 7044
+  label: 大承氣證十九陽明三十八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d52
+    span:
+    - body
+    - 7044
+    - 7141
+  label: 大承氣證二十陽明三十九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d53
+    span:
+    - body
+    - 7141
+    - 7343
+  label: 大承氣證二十一陽明四十
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d54
+    span:
+    - body
+    - 7343
+    - 7483
+  label: 三陽合病證二十二陽明四十一
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d55
+    span:
+    - body
+    - 7483
+    - 7596
+  label: 汗多亡津二十三陽明四十二
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d56
+    span:
+    - body
+    - 7596
+    - 7676
+  label: 胃熱陽絕證二十四陽明四十三
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d57
+    span:
+    - body
+    - 7676
+    - 7824
+  label: 大承氣證二十五陽明四十四
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d58
+    span:
+    - body
+    - 7824
+    - 7887
+  label: 大承氣證二十六陽明四十五
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d59
+    span:
+    - body
+    - 7887
+    - 8046
+  label: 大承氣證二十七陽明四十六
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d60
+    span:
+    - body
+    - 8046
+    - 8226
+  label: 陽明瘀血抵當證一陽明四十七
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d61
+    span:
+    - body
+    - 8226
+    - 8475
+  label: 抵當證二陽明四十八
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d62
+    span:
+    - body
+    - 8475
+    - 8625
+  label: 熱入血室證三陽明四十九
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ef016_jc_006-d8.d2d63
+    span:
+    - body
+    - 8625
+    - 8657
+  label: 陽明解期陽明五十
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.h1s1
+    span:
+    - body
+    - 0
+    - 5334
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9d2
+    span:
+    - body
+    - 2
+    - 5334
+  label: 陽明經下篇三十三章
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d2
+    span:
+    - body
+    - 11
+    - 409
+  label: 陽明虛證
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d3
+    span:
+    - body
+    - 409
+    - 741
+  label: 陽明虛證提綱陽明五十一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d4
+    span:
+    - body
+    - 741
+    - 937
+  label: 中風瘕泄證一陽明五十二
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d5
+    span:
+    - body
+    - 937
+    - 1005
+  label: 四逆證二陽明五十三
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d6
+    span:
+    - body
+    - 1005
+    - 1067
+  label: 胃中虛冷證三陽明五十四
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d7
+    span:
+    - body
+    - 1067
+    - 1169
+  label: 胃中寒冷證四陽明五十五
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d8
+    span:
+    - body
+    - 1169
+    - 1258
+  label: 噦而腹滿證五陽明五十六
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d9
+    span:
+    - body
+    - 1258
+    - 1309
+  label: 身癢無汗證六陽明五十七
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d10
+    span:
+    - body
+    - 1309
+    - 1431
+  label: 咳嘔厥逆證七陽明五十八
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d11
+    span:
+    - body
+    - 1431
+    - 1540
+  label: 咳逆咽痛證八陽明五十九
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d12
+    span:
+    - body
+    - 1540
+    - 1633
+  label: 吳茱萸證九陽明六十
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d13
+    span:
+    - body
+    - 1633
+    - 1679
+  label: 吳茱萸湯六十三
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d14
+    span:
+    - body
+    - 1679
+    - 1734
+  label: 嘔多忌攻證十陽明六十一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d15
+    span:
+    - body
+    - 1734
+    - 2069
+  label: 五苓散證十一陽明六十二
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d16
+    span:
+    - body
+    - 2069
+    - 2176
+  label: 心下硬滿證十二陽明六十三
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d17
+    span:
+    - body
+    - 2176
+    - 2355
+  label: 寒熱脈緊證十三陽明六十四
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d18
+    span:
+    - body
+    - 2355
+    - 2814
+  label: 梔子白虎豬苓證十四陽明六十五
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d19
+    span:
+    - body
+    - 2814
+    - 2865
+  label: 豬苓湯六十四
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d20
+    span:
+    - body
+    - 2865
+    - 2942
+  label: 汗多亡陽證十五陽明六十六
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d21
+    span:
+    - body
+    - 2942
+    - 2999
+  label: 譫語喘滿證十六陽明六十七
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d22
+    span:
+    - body
+    - 2999
+    - 3079
+  label: 譫語鄭聲證十七陽明六十八
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d23
+    span:
+    - body
+    - 3079
+    - 3258
+  label: 梔子豉證十八陽明六十九
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d24
+    span:
+    - body
+    - 3258
+    - 3573
+  label: 白虎證十九陽明七十
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d25
+    span:
+    - body
+    - 3573
+    - 3684
+  label: 汗多胃燥證二十陽明七十一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d26
+    span:
+    - body
+    - 3684
+    - 3735
+  label: 口燥欲衄證二十一陽明七十二
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d27
+    span:
+    - body
+    - 3735
+    - 3794
+  label: 鼻燥欲衄證二十二陽明七十三
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d28
+    span:
+    - body
+    - 3794
+    - 3907
+  label: 脈浮盜汗證二十三陽明七十四
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d29
+    span:
+    - body
+    - 3907
+    - 4092
+  label: 汗解緊愈證二十四陽明七十五
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d30
+    span:
+    - body
+    - 4092
+    - 4199
+  label: 發熱色黃證二十五陽明七十六
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d31
+    span:
+    - body
+    - 4199
+    - 4317
+  label: 無汗發黃證二十六陽明七十七
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d32
+    span:
+    - body
+    - 4317
+    - 4393
+  label: 微汗發黃證二十七陽明七十八
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d33
+    span:
+    - body
+    - 4393
+    - 4519
+  label: 茵陳蒿證二十八陽明七十九
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d34
+    span:
+    - body
+    - 4519
+    - 4649
+  label: 脈遲發黃二十九陽明八十
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d35
+    span:
+    - body
+    - 4649
+    - 5093
+  label: 柴胡麻黃證三十陽明八十一
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d36
+    span:
+    - body
+    - 5093
+    - 5195
+  label: 小柴胡證三十一陽明八十二
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ef016_jc_007-d9.d2d37
+    span:
+    - body
+    - 5195
+    - 5334
+  label: 小柴胡證三十二陽明八十三
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.h1s1
+    span:
+    - body
+    - 0
+    - 5551
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10d2
+    span:
+    - body
+    - 2
+    - 5551
+  label: 少陽經上篇二十二章
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d2
+    span:
+    - body
+    - 11
+    - 361
+  label: 少陽本病
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d3
+    span:
+    - body
+    - 361
+    - 626
+  label: 少陽經提綱少陽一
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d4
+    span:
+    - body
+    - 626
+    - 1345
+  label: 少陽經病小柴胡證一少陽二
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d5
+    span:
+    - body
+    - 1345
+    - 1613
+  label: 小柴胡湯
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d6
+    span:
+    - body
+    - 1613
+    - 1987
+  label: 小柴胡證二少陽三
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d7
+    span:
+    - body
+    - 1987
+    - 2023
+  label: 小柴胡證三少陽四
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d8
+    span:
+    - body
+    - 2023
+    - 2159
+  label: 小柴胡證四少陽五
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d9
+    span:
+    - body
+    - 2159
+    - 2247
+  label: 小柴胡證五少陽六
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d10
+    span:
+    - body
+    - 2247
+    - 2583
+  label: 柴胡桂枝證六少陽七
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d11
+    span:
+    - body
+    - 2583
+    - 2652
+  label: 柴胡桂枝湯六十六
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d12
+    span:
+    - body
+    - 2652
+    - 2805
+  label: 小柴胡證少陽八
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d13
+    span:
+    - body
+    - 2805
+    - 2976
+  label: 小柴胡證八少陽九
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d14
+    span:
+    - body
+    - 2976
+    - 3037
+  label: 小建中湯六十七
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d15
+    span:
+    - body
+    - 3037
+    - 3079
+  label: 小柴胡證九少陽十
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d16
+    span:
+    - body
+    - 3079
+    - 3141
+  label: 屬陽明證十少陽十一
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d17
+    span:
+    - body
+    - 3141
+    - 3263
+  label: 黃芩半夏證十一少陽十二入陽明去路
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d18
+    span:
+    - body
+    - 3263
+    - 3321
+  label: 黃芩湯六十八
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d19
+    span:
+    - body
+    - 3321
+    - 3375
+  label: 黃芩加半夏生薑湯六十九
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d20
+    span:
+    - body
+    - 3375
+    - 3551
+  label: 大柴胡證十二少陽十三入陽明去路
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d21
+    span:
+    - body
+    - 3551
+    - 3616
+  label: 大柴胡湯七十
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d22
+    span:
+    - body
+    - 3616
+    - 4026
+  label: 大柴胡證十三少陽十四入陽明去路
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d23
+    span:
+    - body
+    - 4026
+    - 4356
+  label: 調胃承氣證十四少陽十五入陽明去路
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d24
+    span:
+    - body
+    - 4356
+    - 4467
+  label: 少陽傳經一少陽十六
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d25
+    span:
+    - body
+    - 4467
+    - 4958
+  label: 傳經二少陽十七
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d26
+    span:
+    - body
+    - 4958
+    - 5035
+  label: 傳經三少陽十八入三陰去路
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d27
+    span:
+    - body
+    - 5035
+    - 5200
+  label: 婦人熱入血室一少陽十九
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d28
+    span:
+    - body
+    - 5200
+    - 5390
+  label: 熱入血室二少陽二十
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d29
+    span:
+    - body
+    - 5390
+    - 5518
+  label: 熱入血室三少陽二十一
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ef016_jc_008-d10.d2d30
+    span:
+    - body
+    - 5518
+    - 5551
+  label: 少陽解期少陽二十二
+  type: section
+  level: 3
+hash: sha256:413d768370606e595ae23d346080c278040f164e771b69b05f732acc6510f921
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
