@@ -5,8 +5,6 @@ markers:
   body:
   - {type: xml-element, offset: 10, content: '', id: KR3ef016_jc_NaN-d2.d2.d2p2, name: p, role: open, attrs: {'xml:id': KR3ef016_jc_NaN-d2.d2.d2p2}}
   - {type: 'tls:seg', offset: 10, content: '', id: KR3ef016_jc_NaN-d2.d2.d2.p2s1}
-  - {type: substitution, offset: 41, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
-  - {type: substitution, offset: 188, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4452}}
   - {type: 'tls:seg-start', offset: 238, content: '', id: KR3ef016_jc_NaN-d2.d2.d2.p2s2, seg_type: comm, member_ids: [KR3ef016_jc_NaN-d2.d2.d2.p2s2]}
   - {type: 'tls:seg', offset: 238, content: '', id: KR3ef016_jc_NaN-d2.d2.d2.p2s2}
   - {type: punctuation, offset: 238, content: （, id: KR3ef016_jc_001-bkkpn1}
@@ -101,4 +99,4 @@ markers:
   - {type: 'tls:seg', offset: 2708, content: '', id: KR3ef016_jc_NaN-d2.d2.d10.p2s1}
   - {type: xml-element, offset: 2898, content: '', id: KR3ef016_jc_NaN-d2.d2.d10p2_end, name: p, role: close, attrs: {'xml:id': KR3ef016_jc_NaN-d2.d2.d10p2}}
   back: []
-hash: sha256:68d2e155cef6b2b3e6de04b7cdd6d70aaf45765626d1b3d6dad492553da91c2c
+hash: sha256:0bab8555e6b001c8c731b9ccf7ace2649614c9a8e683ea3b6c5b44376f9a5767
