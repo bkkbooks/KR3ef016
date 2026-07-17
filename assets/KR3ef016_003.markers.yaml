@@ -185,6 +185,7 @@ markers:
   - {type: xml-element, offset: 4269, content: '', id: KR3ef016_jc_002-d4.d2.d25p4, name: p, role: open, attrs: {'xml:id': KR3ef016_jc_002-d4.d2.d25p4}}
   - {type: 'tls:seg', offset: 4269, content: '', id: KR3ef016_jc_002-d4.d2.d25.p4s1}
   - {type: punctuation, offset: 4275, content: (, id: KR3ef016_jc_003-bkkpn11}
+  - {type: voice, offset: 4275, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 4277, content: ), id: KR3ef016_jc_003-bkkpn12}
   - {type: xml-element, offset: 4356, content: '', id: KR3ef016_jc_002-d4.d2.d25p4_end, name: p, role: close, attrs: {'xml:id': KR3ef016_jc_002-d4.d2.d25p4}}
   - {type: xml-element, offset: 4361, content: '', id: KR3ef016_jc_002-d4.d2.d26p2, name: p, role: open, attrs: {'xml:id': KR3ef016_jc_002-d4.d2.d26p2}}
@@ -340,6 +341,7 @@ markers:
   - {type: 'tls:seg', offset: 7349, content: '', id: KR3ef016_jc_002-d4.d2.d43.p4s1}
   - {type: substitution, offset: 7350, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
   - {type: punctuation, offset: 7352, content: (, id: KR3ef016_jc_003-bkkpn21}
+  - {type: voice, offset: 7352, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 7354, content: ), id: KR3ef016_jc_003-bkkpn22}
   - {type: substitution, offset: 7383, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
   - {type: substitution, offset: 7389, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
@@ -490,4 +492,4 @@ markers:
   - {type: 'tls:seg', offset: 9538, content: '', id: KR3ef016_jc_002-d4.d2.d56.p4s1}
   - {type: xml-element, offset: 9576, content: '', id: KR3ef016_jc_002-d4.d2.d56p4_end, name: p, role: close, attrs: {'xml:id': KR3ef016_jc_002-d4.d2.d56p4}}
   back: []
-hash: sha256:4912a3d67dd5096bc20fe8826f45d9b84ef4d92c7cf8b3c3385a2e4f43074eea
+hash: sha256:cd8e154f4481931ebd783b071f343aa796ea695c6c255e89e0c9dcf19b6d0209
